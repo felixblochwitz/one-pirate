@@ -1,0 +1,16 @@
+dist/
+node_modules/
+.turbo/
+.svelte-kit/
+build/
+env/
+__pycache__/
+*.pyc
+target/
+.DS_Store
+math/games/*/library/books/
+math/games/*/library/forces/
+math/games/*/library/lookup_tables/
+math/games/*/library/optimization_files/
+math/uploads/.env
+.cache/
