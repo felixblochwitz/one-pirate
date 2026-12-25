@@ -6,11 +6,13 @@
 		H2: 'Gold cart',
 		H3: 'Dynamite',
 		H4: 'Shovel',
-		L1: 'Heart',
-		L2: 'Spade',
-		L3: 'Club',
-		L4: 'Diamond',
-		L5: 'Pickaxe',
+		H5: 'Pickaxe',
+		L1: 'A',
+		L2: 'K',
+		L3: 'Q',
+		L4: 'J',
+		L5: '10',
+		L6: '9',
 	};
 </script>
 
@@ -40,8 +42,8 @@
 		multiply together on each way that uses them.
 	</p>
 	<p>
-		3, 4 or 5 scatters anywhere award 8, 12 or 15 free spins respectively. During free spins, 2, 3,
-		4 or 5 scatters add 3, 5, 8 or 12 spins respectively.
+		3, 4 or 5 straw hat scatters anywhere award 8, 12 or 15 free spins respectively. During free
+		spins, 2, 3, 4 or 5 scatters add 3, 5, 8 or 12 spins respectively.
 	</p>
 	<p>Maximum win: 5,000× the base bet. Target RTP: 96.70%.</p>
 </section>

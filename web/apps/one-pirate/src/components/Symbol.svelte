@@ -4,7 +4,9 @@
 	import { getSymbolInfo } from '../game/utils';
 	import type { SymbolState, RawSymbol } from '../game/types';
 	import { getContext } from '../game/context';
-	import { BitmapText } from 'pixi-svelte';
+	import { BitmapText, SpineProvider, SpineTrack } from 'pixi-svelte';
+	import { stateBetDerived } from 'state-shared';
+	import { SYMBOL_SIZE } from '../game/constants';
 
 	type Props = {
 		x?: number;
@@ -22,14 +24,30 @@
 </script>
 
 {#if isSprite}
-	<SymbolSprite {symbolInfo} x={props.x} y={props.y} oncomplete={props.oncomplete} />
+	<SymbolSprite
+		{symbolInfo}
+		x={props.x}
+		y={props.y}
+		oncomplete={props.state === 'win' ? undefined : props.oncomplete}
+	/>
+	{#if props.state === 'win'}
+		<SpineProvider x={props.x} y={props.y} key="anticipation" width={SYMBOL_SIZE * 0.19}>
+			<SpineTrack
+				trackIndex={0}
+				animationName="payframe"
+				timeScale={3 * stateBetDerived.timeScale()}
+				loop={props.loop ?? false}
+				listener={{ complete: props.oncomplete }}
+			/>
+		</SpineProvider>
+	{/if}
 {:else}
 	<SymbolSpine
 		loop={props.loop}
 		{symbolInfo}
 		x={props.x}
 		y={props.y}
-		showWinFrame={props.state === 'win' && !['S', 'M'].includes(props.rawSymbol.name)}
+		showWinFrame={props.state === 'win'}
 		listener={{
 			complete: props.oncomplete,
 			event: (_, event) => {

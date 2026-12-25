@@ -23,3 +23,25 @@ This keeps the existing board while allowing every row combination to win. It al
 **Balance targets.** Target 96.70% RTP in base, enhanced and bonus-buy modes, high volatility, and a maximum round win of 5,000× the base bet. The [math configuration](../math/games/one_pirate/game_config.py) defines payouts and free-spin awards. Keep the [frontend configuration](../web/apps/one-pirate/src/game/config.ts) and [player guide](../web/apps/one-pirate/src/components/GameGuide.svelte) in sync when these change.
 
 **Validation at adoption.** The optimized tables for 100,000 rounds per mode returned 96.70% weighted RTP in each mode. An independent payout check covered 31,444 boards, including 2,217 wins with multiple multiplying wilds. Re-run `make sims` after math changes; these results apply to the initial conversion.
+
+## 003 — Set regular-symbol payouts before designing bonuses
+
+**2026-12-25 · Implemented for playtesting**
+
+Use five premium and six low symbols. Keep the per-way awards close to the proposed reference while designing wilds and bonus features iteratively. Each card rank is a distinct symbol even when its payouts match another rank's.
+
+| Symbol | 3 reels | 4 reels | 5 reels |
+| --- | ---: | ---: | ---: |
+| H1 | 1× | 1.5× | 2.5× |
+| H2 | 0.8× | 1× | 1.5× |
+| H3 | 0.6× | 0.8× | 1× |
+| H4 | 0.5× | 0.6× | 0.8× |
+| H5 | 0.4× | 0.5× | 0.6× |
+| L1–L4: A, K, Q, J | 0.3× | 0.4× | 0.5× |
+| L5–L6: 10, 9 | 0.3× | 0.4× | 0.5× |
+
+The pickaxe is now H5. The six low symbols use distinct card ranks. The 3- and 4-reel awards for 10 and 9 are provisional. A straw hat marks the scatter. Wild behavior, scatter awards and bonus mechanics remain prototype settings.
+
+**Initial measurement.** In the optimized normal-spin table, regular wins contribute 59.93 percentage points and free spins contribute 36.77, for 96.70% total RTP. Free spins trigger about once per 200 rounds. These figures describe the weighted prototype, not unweighted reel probabilities.
+
+Measure regular-spin payouts, including wins on triggering spins, separately from additional bonus payouts. Use the difference between the target RTP and regular-spin contribution to guide bonus design. If regular spins already exceed the target, revisit symbol frequencies, stacking or wild behavior first.

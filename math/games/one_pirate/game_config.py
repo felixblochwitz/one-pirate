@@ -30,34 +30,19 @@ class GameConfig(Config):
         self.num_rows = [3] * self.num_reels
         # Board and Symbol Properties
         # Total-bet multiples per winning way. Wilds only substitute on reels 2–5.
+        card_pays = (0.3, 0.4, 0.5)
+        payouts = {
+            "H1": (1.0, 1.5, 2.5),
+            "H2": (0.8, 1.0, 1.5),
+            "H3": (0.6, 0.8, 1.0),
+            "H4": (0.5, 0.6, 0.8),
+            "H5": (0.4, 0.5, 0.6),
+            **{f"L{rank}": card_pays for rank in range(1, 7)},
+        }
         self.paytable = {
-            (3, "H1"): 2,
-            (4, "H1"): 5,
-            (5, "H1"): 15,
-            (3, "H2"): 1,
-            (4, "H2"): 3,
-            (5, "H2"): 8,
-            (3, "H3"): 0.6,
-            (4, "H3"): 2,
-            (5, "H3"): 5,
-            (3, "H4"): 0.5,
-            (4, "H4"): 1.5,
-            (5, "H4"): 4,
-            (3, "L1"): 0.3,
-            (4, "L1"): 0.8,
-            (5, "L1"): 2,
-            (3, "L2"): 0.2,
-            (4, "L2"): 0.5,
-            (5, "L2"): 1.5,
-            (3, "L3"): 0.2,
-            (4, "L3"): 0.5,
-            (5, "L3"): 1.5,
-            (3, "L4"): 0.1,
-            (4, "L4"): 0.4,
-            (5, "L4"): 1,
-            (3, "L5"): 0.1,
-            (4, "L5"): 0.3,
-            (5, "L5"): 0.8,
+            (kind, symbol): amount
+            for symbol, awards in payouts.items()
+            for kind, amount in enumerate(awards, start=3)
         }
 
         self.include_padding = True

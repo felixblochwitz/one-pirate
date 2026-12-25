@@ -1,0 +1,110 @@
+{
+  "frames": {
+    "rankA": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "rankK": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "rankQ": {
+      "frame": {
+        "x": 512,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "rankJ": {
+      "frame": {
+        "x": 768,
+        "y": 0,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "rank10": {
+      "frame": {
+        "x": 0,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "rank9": {
+      "frame": {
+        "x": 256,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    },
+    "rankS": {
+      "frame": {
+        "x": 512,
+        "y": 256,
+        "w": 256,
+        "h": 256
+      },
+      "trimmed": false,
+      "rotated": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 256
+      }
+    }
+  },
+  "meta": {
+    "image": "ranks.png",
+    "scale": "1",
+    "size": {
+      "w": 1024,
+      "h": 512
+    }
+  }
+}
