@@ -178,12 +178,6 @@ const l1Static = { type: 'sprite', assetKey: 'l1.webp', sizeRatios: { width: 1, 
 const l2Static = { type: 'sprite', assetKey: 'l2.webp', sizeRatios: { width: 1, height: 1 } };
 const l3Static = { type: 'sprite', assetKey: 'l3.webp', sizeRatios: { width: 1, height: 1 } };
 const l4Static = { type: 'sprite', assetKey: 'l4.webp', sizeRatios: { width: 1, height: 1 } };
-const l5Static = {
-	type: 'spine',
-	assetKey: 'M',
-	animationName: 'low_multiplier_static',
-	sizeRatios: { width: 0.3, height: 0.3 },
-};
 
 const sStatic = { type: 'sprite', assetKey: 's.png', sizeRatios: { width: 1.243, height: 1.243 } };
 const wStatic = { type: 'sprite', assetKey: 'w.png', sizeRatios: { width: 1.12, height: 1.12 } };
@@ -309,18 +303,19 @@ export const SYMBOL_INFO_MAP = {
 		spin: l4Static,
 		land: l4Static,
 	},
+	// Use the spare pickaxe artwork for the fifth regular low symbol.
 	L5: {
 		explosion,
 		win: {
 			type: 'spine',
-			assetKey: 'M',
-			animationName: 'low_multiplier_pay',
-			sizeRatios: { width: 0.3, height: 0.3 },
+			assetKey: 'H5',
+			animationName: 'h5',
+			sizeRatios: { width: 0.5 * 0.9, height: HIGH_SYMBOL_SIZE * 0.53 },
 		},
-		postWinStatic: l5Static,
-		static: l5Static,
-		spin: l5Static,
-		land: l5Static,
+		postWinStatic: h5Static,
+		static: h5Static,
+		spin: h5Static,
+		land: h5Static,
 	},
 	W: {
 		explosion,

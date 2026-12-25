@@ -12,7 +12,7 @@ class GameState(GameStateOverride):
             self.draw_board()
 
             # Evaluate wins, update wallet, transmit events
-            self.evaluate_lines_board()
+            self.evaluate_ways_board()
 
             self.win_manager.update_gametype_wins(self.gametype)
             if self.check_fs_condition():
@@ -28,7 +28,7 @@ class GameState(GameStateOverride):
             self.update_freespin()
             self.draw_board()
 
-            self.evaluate_lines_board()
+            self.evaluate_ways_board()
 
             if self.check_fs_condition():
                 self.update_fs_retrigger_amt()

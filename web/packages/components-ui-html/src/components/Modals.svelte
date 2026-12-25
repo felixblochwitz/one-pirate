@@ -13,6 +13,7 @@
 
 	type Props = {
 		version: Snippet;
+		gameGuide?: Snippet;
 	};
 
 	const props: Props = $props();
@@ -25,9 +26,11 @@
 <ModalAutoSpin />
 <ModalAutoSpinMessage />
 <ModalPayTable>
+	{@render props.gameGuide?.()}
 	{@render props.version()}
 </ModalPayTable>
 <ModalGameRules>
+	{@render props.gameGuide?.()}
 	{@render props.version()}
 </ModalGameRules>
 <ModalSettings />

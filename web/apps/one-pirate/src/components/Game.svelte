@@ -26,6 +26,7 @@
 	import FreeSpinOutro from './FreeSpinOutro.svelte';
 	import Transition from './Transition.svelte';
 	import I18nTest from './I18nTest.svelte';
+	import GameGuide from './GameGuide.svelte';
 
 	const context = getContext();
 
@@ -68,7 +69,7 @@
 
 		<UI>
 			{#snippet gameName()}
-				<UiGameName name="ONE PIRATE" />
+				<UiGameName name="ONE PIRATE · 243 WAYS" />
 			{/snippet}
 			{#snippet logo()}
 				<Sprite
@@ -92,6 +93,9 @@
 </App>
 
 <Modals>
+	{#snippet gameGuide()}
+		<GameGuide />
+	{/snippet}
 	{#snippet version()}
 		<GameVersion version="0.0.0" />
 	{/snippet}

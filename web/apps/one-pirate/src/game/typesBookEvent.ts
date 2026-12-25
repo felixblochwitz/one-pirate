@@ -62,11 +62,9 @@ type BookEventWinInfo = {
 		win: number;
 		positions: Position[];
 		meta: {
-			lineIndex: number;
-			multiplier: number;
+			ways: number;
 			winWithoutMult: number;
 			globalMult: number;
-			lineMultiplier: number;
 		};
 	}[];
 };
