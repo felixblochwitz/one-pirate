@@ -1,8 +1,9 @@
 # One Pirate
 
-Stake Engine game. Monorepo:
+One Pirate is a 5×3 Stake Engine slot with 243 ways to win and no cascades.
+See the [decision log](docs/decisions.md) for the reasoning behind the game rules, artwork and implementation.
 
-- `math/` – Math SDK (Python 3.12, Rust optimizer). Game: `math/games/one_pirate/` (based on the SDK's `0_0_lines` sample).
+- `math/` – Math SDK (Python 3.12, Rust optimizer). Game: `math/games/one_pirate/`, using the SDK's `Ways` evaluator.
 - `web/` – Web SDK (Svelte 5, PixiJS, pnpm + turbo). App: `web/apps/one-pirate/` (based on the SDK's `lines` sample).
 
 ## Setup
