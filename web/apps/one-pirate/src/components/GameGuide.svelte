@@ -2,11 +2,11 @@
 	import config from '../game/config';
 
 	const symbols = {
-		H1: 'Miner',
-		H2: 'Gold cart',
-		H3: 'Dynamite',
-		H4: 'Shovel',
-		H5: 'Pickaxe',
+		H1: 'Captain',
+		H2: 'Swordsman',
+		H3: 'Cook',
+		H4: 'Navigator',
+		H5: 'Sharpshooter',
 		L1: 'A',
 		L2: 'K',
 		L3: 'Q',

@@ -10,45 +10,25 @@ export default {
 			.href,
 		preload: true,
 	},
-	H1: {
-		type: 'spine',
-		src: {
-			atlas: new URL('../../assets/spines/symbols/symbols.atlas', import.meta.url).href,
-			skeleton: new URL('../../assets/spines/symbols/h1.json', import.meta.url).href,
-			scale: 2,
-		},
+	captain: {
+		type: 'sprite',
+		src: new URL('../../assets/sprites/captain.png', import.meta.url).href,
 	},
-	H2: {
-		type: 'spine',
-		src: {
-			atlas: new URL('../../assets/spines/symbols/symbols.atlas', import.meta.url).href,
-			skeleton: new URL('../../assets/spines/symbols/h2.json', import.meta.url).href,
-			scale: 2,
-		},
+	swordsman: {
+		type: 'sprite',
+		src: new URL('../../assets/sprites/swordsman.png', import.meta.url).href,
 	},
-	H3: {
-		type: 'spine',
-		src: {
-			atlas: new URL('../../assets/spines/symbols/symbols.atlas', import.meta.url).href,
-			skeleton: new URL('../../assets/spines/symbols/h3.json', import.meta.url).href,
-			scale: 2,
-		},
+	cook: {
+		type: 'sprite',
+		src: new URL('../../assets/sprites/cook.png', import.meta.url).href,
 	},
-	H4: {
-		type: 'spine',
-		src: {
-			atlas: new URL('../../assets/spines/symbols/symbols.atlas', import.meta.url).href,
-			skeleton: new URL('../../assets/spines/symbols/h4.json', import.meta.url).href,
-			scale: 2,
-		},
+	navigator: {
+		type: 'sprite',
+		src: new URL('../../assets/sprites/navigator.png', import.meta.url).href,
 	},
-	H5: {
-		type: 'spine',
-		src: {
-			atlas: new URL('../../assets/spines/symbols/symbols.atlas', import.meta.url).href,
-			skeleton: new URL('../../assets/spines/symbols/h5.json', import.meta.url).href,
-			scale: 2,
-		},
+	sharpshooter: {
+		type: 'sprite',
+		src: new URL('../../assets/sprites/sharpshooter.png', import.meta.url).href,
 	},
 	ranks: {
 		type: 'sprites',
